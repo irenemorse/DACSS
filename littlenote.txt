@@ -1,1 +1,3 @@
-Welcome to DACSS 690R!
+Welcome to 690R!
+
+This is a great lesson.

@@ -1,3 +1,2 @@
 Welcome to 690R!
-
-This is a great lesson.
+THis course covers data preprocessing.

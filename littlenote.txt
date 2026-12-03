@@ -1,2 +1,3 @@
 Welcome to 690R!
 THis course covers data preprocessing.
+May your coffee be strong and your deadlines be far.
